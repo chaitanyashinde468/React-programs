@@ -109,3 +109,48 @@ function App() {
 }
 
 export default App;
+
+
+# Expected Output — React Hooks + Custom Hooks
+
+Initial page:
+
+React Hooks Practice
+
+First Counter: 0
+
+Second Counter: 10
+
+---
+
+After clicking Increment First:
+
+First Counter: 1
+
+Second Counter: 10
+
+---
+
+After clicking Increment First again:
+
+First Counter: 2
+
+Second Counter: 10
+
+---
+
+After clicking Increment Second:
+
+First Counter: 2
+
+Second Counter: 11
+
+---
+
+After clicking Reset First:
+
+First Counter: 0
+
+Second Counter: 11
+
+**Observation:** Both components use the same custom Hook implementation, but their counter states remain independent.
