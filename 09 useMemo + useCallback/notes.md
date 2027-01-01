@@ -103,3 +103,53 @@ useCallback:
 - React.memo optimizes component rendering based on props.
 - Unnecessary memoization can add complexity and overhead.
 - React may discard memoized values in certain situations; they are performance optimizations, not semantic guarantees.
+
+# Interview Questions
+
+## Q1. What is useMemo in React?
+
+useMemo is a React Hook used to memoize the result of a calculation. It reuses the cached result when dependencies have not changed.
+
+## Q2. What is useCallback in React?
+
+useCallback is a React Hook used to memoize a function reference. It returns the same function reference while its dependencies remain unchanged.
+
+## Q3. What is the difference between useMemo and useCallback?
+
+useMemo memoizes a calculated value, whereas useCallback memoizes a function reference.
+
+## Q4. What is React.memo?
+
+React.memo is a higher-order component that can skip rendering a component when its props remain unchanged according to its comparison.
+
+## Q5. Does useCallback prevent component re-rendering?
+
+No. useCallback only helps maintain a stable function reference. When combined with React.memo, it can help prevent unnecessary child component re-renders caused by a changing callback prop.
+
+## Q6. What is memoization?
+
+Memoization is a performance optimization technique in which the result of a calculation or a reference is cached and reused when the relevant dependencies have not changed.
+
+## Q7. When should we use useMemo?
+
+We should use useMemo when a component performs expensive calculations, such as filtering or sorting large datasets, and recalculating them on unrelated renders would be costly.
+
+## Q8. When should we use useCallback?
+
+We should use useCallback when a stable function reference is useful, such as when passing callbacks to memoized child components or using a function as a Hook dependency.
+
+## Q9. Can we use useMemo and useCallback together?
+
+Yes. They can be used together when an application needs both cached calculated values and stable function references.
+
+## Q10. Is memoization always necessary?
+
+No. Memoization has its own overhead and complexity. It should be used when it provides a meaningful performance benefit or when stable identity is needed.
+
+## Q11. What happens when a dependency changes?
+
+React recalculates the memoized value or returns a new callback function when the corresponding dependencies change during a render.
+
+## Q12. What is the relationship between useMemo and useCallback?
+
+Conceptually, useCallback(fn, dependencies) is equivalent to useMemo(() => fn, dependencies).
