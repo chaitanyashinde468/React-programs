@@ -157,3 +157,13 @@ function App() {
 }
 
 export default App;
+
+Expected console behaviour
+Example	Action	Expected behaviour
+SquareCalculator	Click Count	Square calculation does not run again
+SquareCalculator	Change Number	Square calculation runs again
+CampaignList	Click Count	Filtering does not run again
+NormalChild	Increment	Child renders again
+MemoChild	Increment	Child does not render again
+
+Important learning point: Example 3 and Example 4 demonstrate why useCallback is more useful when combined with React.memo.
